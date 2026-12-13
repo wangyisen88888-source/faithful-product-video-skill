@@ -12,6 +12,8 @@ problem — the product in the video is no longer the product you sell.
 This skill teaches an AI agent a production discipline that keeps the product
 pixel-faithful:
 
+> **Also free on Agensi:** [Faithful Product Video on Agensi](https://www.agensi.io/skills/faithful-product-video) — use it through your connected agent, no download needed. This GitHub repository remains the open-source home of the skill (MIT).
+
 1. **Lock the original** — read every character on the product back to the
    user and list what must never change, before planning any scene.
 2. **Approve before generating** — scene, camera, and duration are confirmed
